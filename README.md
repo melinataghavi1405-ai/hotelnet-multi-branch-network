@@ -25,3 +25,6 @@ The project focuses on network segmentation, inter-VLAN communication, dynamic r
 
 ## Network Design
 Each hotel branch has separate VLANs for user and administrative networks. The three routers are interconnected using serial
+## Network Topology
+
+![HotelNet Network Topology](IMG_6749.jpeg)
